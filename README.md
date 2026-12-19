@@ -1,5 +1,4 @@
-https://capsule-render.vercel.app/api?type=blur&height=400&color=1F5138&section=header&reversal=false&text=THOMAS+PUTZ&textBg=false&fontColor=F7E7CE&fontSize=75&fontAlign=50&fontAlignY=50&rotate=0&desc=Curiosity+becomes+knowledge.+Knowledge+becomes+skill.&descSize=20&descAlign=50&descAlignY=60
-
+<img src="https://capsule-render.vercel.app/api?type=blur&height=400&color=1F5138&section=header&reversal=false&text=THOMAS+PUTZ&fontColor=F7E7CE&fontSize=75&fontAlign=50&fontAlignY=50&desc=Curiosity+becomes+knowledge.+Knowledge+becomes+skill.&descSize=20&descAlign=50&descAlignY=60" width="100%">
 
 <div data-importer="image" align="center">
   <img data-importer="image" height="200" src="./github/workflows/logo-putz.png"  />
