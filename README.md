@@ -2,7 +2,7 @@ https://capsule-render.vercel.app/api?type=blur&height=400&color=1F5138&section=
 
 
 <div data-importer="image" align="center">
-  <img data-importer="image" height="200" src=""  />
+  <img data-importer="image" height="200" src="./github/workflows/logo-putz.png"  />
 </div>
 
 ###
